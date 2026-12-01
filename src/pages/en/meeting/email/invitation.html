@@ -1,36 +1,34 @@
 ---
-subject: 'Invitation: ${meeting_title}'
+subject: 'You have been invited to join a meeting in Wire'
 ---
 
 <container>
   <row>
     <columns small="12">
-      <h4 class="text-left">${meeting_title}</h4>
-      <p>${inviter_name} has invited you to a meeting on Wire, hosted by ${host_name} (${host_email}).</p>
+      <h4 class="text-left">Meeting invitation</h4>
+      <p>${inviter_name} ${inviter_email_part}has invited you to join a meeting on Wire${host_clause}.</p>
 
       <p>
-        <strong>When</strong>
+        <strong>When:</strong>
         <br />
         ${start_date}
         <br />
-        ${start_time} – ${end_time} (${timezone_short})
+        ${time_range} (${timezone_short})
         <br />
-        <a href="${ics_url}">Add to calendar</a>
+        <a href="${ics_url}">Add Meeting to your calendar</a>
       </p>
 
       <p>
-        <strong>How to join</strong>
+        <strong>How to join:</strong>
         <br />
-        At the time of the meeting, select Join meeting below. You can also paste this link into your browser:
-        <br />
-        <a href="${join_url}">${join_url}</a>
+        At the time of the meeting, click on the button below (or open this link in your browser: ${join_url})
       </p>
 
-      <center><button href="${join_url}" class="expanded radius">Join meeting</button></center>
+      <center><button href="${join_url}" class="radius">Join Meeting</button></center>
 
       <center>
         <p class="text-center x-small">
-          <a href="${support}">Report abusive invitation</a>
+          <a href="${support}">Report abusive invitation link</a>
         </p>
       </center>
       <spacer size="8"></spacer>
