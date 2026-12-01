@@ -67,3 +67,22 @@ table.container {
   border-radius: 24px;
   padding: 16px 16px 0 16px;
 }
+
+// Outlined button of the meeting update email ("View Meeting in Wire").
+table.button.outline {
+  table td {
+    background: $white;
+    border: 1px solid #dce0e3;
+    color: $dark-gray;
+
+    a {
+      color: $dark-gray;
+    }
+  }
+}
+
+table.button.outline:hover table tr td a,
+table.button.outline:active table tr td a,
+table.button.outline table tr td a:visited {
+  color: $dark-gray;
+}
