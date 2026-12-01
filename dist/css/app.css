@@ -529,6 +529,21 @@ table.container {
   padding: 16px 16px 0 16px;
 }
 
+table.button.outline table td {
+  background: #fff;
+  border: 1px solid #dce0e3;
+  color: #42474a;
+}
+table.button.outline table td a {
+  color: #42474a;
+}
+
+table.button.outline:hover table tr td a,
+table.button.outline:active table tr td a,
+table.button.outline table tr td a:visited {
+  color: #42474a;
+}
+
 .index h5 {
   margin-top: 24px;
   margin-bottom: 0;
