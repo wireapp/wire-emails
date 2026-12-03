@@ -1,0 +1,2 @@
+Cosa è cambiato:
+${change_summary}

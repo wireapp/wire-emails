@@ -6,7 +6,7 @@ subject: 'Invito: ${meeting_title}'
   <row>
     <columns small="12">
       <h4 class="text-left">${meeting_title}</h4>
-      <p>${host_name} (${host_email}) ti ha invitato a una riunione su Wire.</p>
+      <p>${inviter_name} ${inviter_email_part}ti ha invitato a una riunione su Wire${host_clause}.</p>
 
       <p>
         <strong>Quando</strong>
@@ -19,14 +19,12 @@ subject: 'Invito: ${meeting_title}'
       </p>
 
       <p>
-        <strong>Come partecipare</strong>
+        <strong>Come entrare:</strong>
         <br />
-        Al momento della riunione, seleziona «Partecipa alla riunione» qui sotto. Puoi anche incollare questo link nel browser:
-        <br />
-        <a href="${join_url}">${join_url}</a>
+        Al momento della riunione, clicca sul pulsante qui sotto (o apri questo link nel tuo browser: ${join_url})
       </p>
 
-      <center><button href="${join_url}" class="expanded radius">Partecipa alla riunione</button></center>
+      <center><button href="${join_url}" class="radius">Partecipa alla riunione</button></center>
 
       <center>
         <p class="text-center x-small">

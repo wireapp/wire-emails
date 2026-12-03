@@ -6,7 +6,7 @@ Betreff: 'Einladung: ${meeting_title}'
   <row>
     <columns small="12">
       <h4 class="text-left">${meeting_title}</h4>
-      <p>${host_name} (${host_email}) hat Sie zu einem Meeting auf Wire eingeladen.</p>
+      <p>${inviter_name} ${inviter_email_part}hat Sie zu einem Meeting${host_clause} auf Wire eingeladen.</p>
 
       <p>
         <strong>Wann</strong>
@@ -19,14 +19,12 @@ Betreff: 'Einladung: ${meeting_title}'
       </p>
 
       <p>
-        <strong>So können Sie teilnehmen</strong>
+        <strong>Wie man beitritt:</strong>
         <br />
-        Wenn das Meeting beginnt, wählen Sie Meeting beitreten. Sie können auch diesen Link in Ihrem Browser öffnen:
-        <br />
-        <a href="${join_url}">${join_url}</a>
+        Zum Zeitpunkt des Treffens klicken Sie auf den Button unten (oder öffnen Sie diesen Link in Ihrem Browser: ${join_url})
       </p>
 
-      <center><button href="${join_url}" class="expanded radius">Meeting beitreten</button></center>
+      <center><button href="${join_url}" class="radius">Meeting beitreten</button></center>
 
       <center>
         <p class="text-center x-small">

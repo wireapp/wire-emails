@@ -1,0 +1,7 @@
+Date et heure mise à jour :
+${start_date}
+${time_range} (${timezone_short})
+
+Date et heure précédentes :
+${previous_start_date}
+${previous_time_range} (${previous_timezone_short})
