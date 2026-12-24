@@ -1,6 +1,6 @@
 # wire-emails
 
-[![Build Status](https://travis-ci.org/wireapp/wire-emails.svg?branch=master)](https://travis-ci.org/wireapp/wire-emails)
+[![Test, Build & Deploy](https://github.com/wireapp/wire-emails/actions/workflows/test_build_deploy.yml/badge.svg?branch=master)](https://github.com/wireapp/wire-emails/actions/workflows/test_build_deploy.yml)
 
 Templates for sending emails, based on [Foundation for Emails](https://foundation.zurb.com/emails.html).
 
